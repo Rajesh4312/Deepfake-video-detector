@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+Dataset/
+extracted_frames/
+faces_detected/
+
+# Videos
+*.mp4
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# IDE files
+.idea/
+*.iml
+
+# Logs
+*.log

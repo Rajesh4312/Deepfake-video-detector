@@ -1,0 +1,183 @@
+/* App.css */
+
+/* Reset some basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+
+/* Navbar styles */
+/* Navbar styles */
+.navbar {
+  width: 100%;
+  background-color: #333; /* Dark background for the navbar */
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: flex-end; /* Align navbar links to the right */
+  align-items: center;
+}
+
+/* Navbar links */
+.navbar ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  margin: 0 20px; /* Space between links */
+}
+
+.navbar ul li a {
+  color: white; /* White text color */
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #4CAF50; /* Green hover effect */
+}
+
+
+/* Center the App */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 20px;
+  margin-top: -10px; /* Adjust content to be below navbar */
+}
+
+/* Heading style */
+h1 {
+  font-size: 2rem;
+  color: #444;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* File input box */
+div[onClick] {
+  border: 2px dashed #4CAF50;
+  padding: 40px;
+  cursor: pointer;
+  margin: 20px 0;
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: border 0.3s ease, background-color 0.3s ease;
+}
+
+div[onClick]:hover {
+  border: 2px dashed #4CAF50;
+  background-color: #eaf1e4;
+}
+
+p {
+  font-size: 1rem;
+  color: #777;
+  margin: 0;
+  padding: 0;
+}
+
+/* Video preview section */
+.video-preview-container {
+  width: 400px; /* Fixed width of the video container */
+  height: 300px; /* Fixed height of the video container */
+  margin-bottom: 20px;
+  background-color: #f4f4f4; /* Light background for video area */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Ensures video fits within the container */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the video covers the area without distortion */
+  border-radius: 8px;
+}
+
+/* Upload button */
+.upload-btn {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.upload-btn:hover {
+  background-color: #45a049;
+}
+
+/* Result and error sections */
+.result-section,
+.error-section {
+  margin-top: 20px;
+  font-size: 1.1rem;
+}
+
+.result-section {
+  color: #2e7d32; /* Green for success */
+}
+
+.error-section {
+  color: #d32f2f; /* Red for error */
+}
+
+input[type="file"] {
+  display: none;
+}
+
+/* Add this in App.css */
+
+/* Processing message */
+.processing-message {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.processing-message p {
+  font-weight: bold;
+}
+
+/* Add a loading spinner */
+.processing-message img {
+  margin-top: 10px;
+  width: 50px; /* You can adjust the size of the spinner */
+  height: 50px;
+}
+
+
